@@ -18,13 +18,19 @@ experience:
   en:
     - role: "Assistant Professor"
       institution: "Kyushu University, Japan"
-      period: "2024 - Present"
+      period: "2025/01 – Present"
       details: "Part of the POSL (Principles of Software engineering and programming Languages) Lab."
+    - role: "Research Fellow"
+      institution: "Kyushu University, Japan"
+      period: "2024/10 – 2024/12"
   zh:
     - role: "助理教授"
       institution: "九州大学，日本"
-      period: "2024 - 至今"
+      period: "2025/01 – 至今"
       details: "隶属于 POSL (Principles of Software engineering and programming Languages) Lab。"
+    - role: "研究员"
+      institution: "九州大学，日本"
+      period: "2024/10 – 2024/12"
 
 interests:
   en:
